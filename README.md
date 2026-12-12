@@ -1,9 +1,15 @@
-# Sacha Le Moign-Avalos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Sacha Le Moign-Avalos, étudiant développeur à Epitech Nice" width="100%">
+</picture>
 
-Étudiant développeur à Epitech Nice (promo 2030), en Expert en Ingénierie Logicielle (RNCP niveau 7).
-Ouvert aux stages et emplois.
+Expert en Ingénierie Logicielle (RNCP niveau 7). Ouvert aux stages et emplois.
 
-[Portfolio](https://sacha-lma.github.io/Portfolio/) · [CV (PDF)](https://sacha-lma.github.io/Portfolio/Sacha-Le-Moign-Avalos-CV.pdf) · [LinkedIn](https://linkedin.com/in/sacha-lma) · [LeetCode](https://leetcode.com/u/PochyDerme/) · [E-mail](mailto:sacha.lemoign-avalos@outlook.fr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-a65f00?style=flat-square)](https://sacha-lma.github.io/Portfolio/)
+[![CV](https://img.shields.io/badge/CV_(PDF)-2b2d33?style=flat-square)](https://sacha-lma.github.io/Portfolio/Sacha-Le-Moign-Avalos-CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2d33?style=flat-square)](https://linkedin.com/in/sacha-lma)
+[![LeetCode](https://img.shields.io/badge/LeetCode-2b2d33?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/PochyDerme/)
+[![E-mail](https://img.shields.io/badge/E--mail-2b2d33?style=flat-square&logo=maildotru&logoColor=white)](mailto:sacha.lemoign-avalos@outlook.fr)
 
 J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, et comment du texte devient des octets qu'un processeur exécute.
 
@@ -22,7 +28,8 @@ J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, 
 
 ## Compétences
 
-**Langages** : C, Python, C#, C++, SQL
+![C](https://img.shields.io/badge/C-2b2d33?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-2b2d33?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-2b2d33?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2b2d33?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2b2d33?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-2b2d33?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-2b2d33?style=flat-square&logo=git&logoColor=white)
+
 **Domaines** : programmation système, algorithmie, machines virtuelles et assembleurs, IA, cybersécurité
 **Langues** : français (natif), anglais C1, italien B2
 
