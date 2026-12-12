@@ -35,20 +35,14 @@ J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, 
 
 ## Activité
 
-<details open>
-<summary><b>GitHub</b></summary>
-<br>
+### GitHub
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sacha-lma/sacha-lma/output/github-dark.svg">
   <img src="https://raw.githubusercontent.com/sacha-lma/sacha-lma/output/github-light.svg" alt="Statistiques GitHub" width="100%">
 </picture>
 
-</details>
-
-<details>
-<summary><b>LeetCode</b> (cliquer pour afficher)</summary>
-<br>
+### LeetCode
 
 <a href="https://leetcode.com/u/PochyDerme/">
 <picture>
@@ -56,5 +50,3 @@ J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, 
   <img src="https://raw.githubusercontent.com/sacha-lma/sacha-lma/output/leetcode-light.svg" alt="Statistiques LeetCode" width="100%">
 </picture>
 </a>
-
-</details>
