@@ -35,14 +35,7 @@ J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, 
 
 ## Activité
 
-<p>
-  <img src="https://streak-stats.demolab.com/?user=sacha-lma&theme=transparent" alt="Streak GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sacha-lma&layout=compact&theme=transparent" alt="Langages les plus utilisés" height="165">
-</p>
-
-<a href="https://leetcode.com/u/PochyDerme/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/PochyDerme?theme=dark&ext=heatmap">
-    <img src="https://leetcard.jacoblin.cool/PochyDerme?theme=light&ext=heatmap" alt="Stats LeetCode" width="500">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sacha-lma/sacha-lma/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/sacha-lma/sacha-lma/output/activity-light.svg" alt="Activité GitHub et LeetCode" width="100%">
+</picture>
