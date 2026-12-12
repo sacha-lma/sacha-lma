@@ -28,7 +28,7 @@ J'aime comprendre comment un programme tourne vraiment : qui gère la mémoire, 
 
 ## Compétences
 
-![C](https://img.shields.io/badge/C-2b2d33?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-2b2d33?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-2b2d33?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2b2d33?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2b2d33?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-2b2d33?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-2b2d33?style=flat-square&logo=git&logoColor=white)
+![C](https://img.shields.io/badge/C-2b2d33?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-2b2d33?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-2b2d33?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2b2d33?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-2b2d33?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-2b2d33?style=flat-square&logo=linux&logoColor=white)
 
 **Domaines** : programmation système, algorithmie, machines virtuelles et assembleurs, IA, cybersécurité
 **Langues** : français (natif), anglais C1, italien B2
