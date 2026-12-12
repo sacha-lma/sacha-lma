@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Statistiques GitHub">
+<rect x=".75" y=".75" width="1198.5" height="238.5" rx="14" fill="#f4f2ed" stroke="#d6d4d0" stroke-width="1.5"/>
+<rect x="348" y="40" width="1.5" height="164" fill="#d6d4d0"/>
+<rect x="678" y="40" width="1.5" height="164" fill="#d6d4d0"/>
+<text x="56" y="108" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" text-anchor="start" fill="#121316">3 354</text>
+<text x="56" y="146" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">contributions</text>
+<text x="56" y="190" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#a65f00">depuis 09/2025</text>
+<text x="388" y="108" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" text-anchor="start" fill="#121316">1 j</text>
+<text x="388" y="146" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">série en cours</text>
+<text x="388" y="190" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#a65f00">record : 17 j</text>
+<text x="720" y="75" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">C</text>
+<rect x="880" y="64" width="180" height="9" rx="4.5" fill="#d6d4d0"/>
+<rect x="880" y="64" width="160" height="9" rx="4.5" fill="#a65f00"/>
+<text x="1144" y="75" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#121316">89 %</text>
+<text x="720" y="111" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">Shell</text>
+<rect x="880" y="100" width="180" height="9" rx="4.5" fill="#d6d4d0"/>
+<rect x="880" y="100" width="12" height="9" rx="4.5" fill="#a65f00"/>
+<text x="1144" y="111" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#121316">6 %</text>
+<text x="720" y="147" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">Python</text>
+<rect x="880" y="136" width="180" height="9" rx="4.5" fill="#d6d4d0"/>
+<rect x="880" y="136" width="9" height="9" rx="4.5" fill="#a65f00"/>
+<text x="1144" y="147" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#121316">4 %</text>
+<text x="720" y="183" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#5e6066">Assembly</text>
+<rect x="880" y="172" width="180" height="9" rx="4.5" fill="#d6d4d0"/>
+<rect x="880" y="172" width="9" height="9" rx="4.5" fill="#a65f00"/>
+<text x="1144" y="183" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#121316">0 %</text>
+</svg>
