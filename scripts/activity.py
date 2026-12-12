@@ -33,7 +33,7 @@ def fetch():
     user = github("""query($login:String!){user(login:$login){
         contributionsCollection{contributionYears}
         repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){
-          nodes{languages(first:10){edges{size node{name}}}}}}}""")
+          nodes{name languages(first:10){edges{size node{name}}}}}}}""")
     days = {}
     for year in user["contributionsCollection"]["contributionYears"]:
         calendar = github("""query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){
@@ -46,6 +46,8 @@ def fetch():
 
     languages = {}
     for repo in user["repositories"]["nodes"]:
+        if repo["name"] == GITHUB_USER:  # le dépôt du profil ne compte pas
+            continue
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             if name != "Makefile":
